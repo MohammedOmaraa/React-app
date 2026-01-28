@@ -1,0 +1,21 @@
+react => cra , vite 
+ ali
+
+npm run ali
+
+npm run dev
+npm exec vite => npx  vite
+
+CRA vs Vite 
+
+Liverserver not support
+
+1- transpilation and bundling
+2- Hot module replacement (HMR)
+3- typescript, jsx
+4- modules
+
+transpilation    vs    bundling
+cra    babel.js        wepback
+vite   esbuild         rollup
+
